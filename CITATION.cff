@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Risk-controlled replacement from RUL predictions: conformal prediction on NASA C-MAPSS"
+authors:
+  - family-names: Hora
+    given-names: Bhavjeet Singh
+    orcid: "https://orcid.org/0009-0004-1991-0108"
+    affiliation: "Florida International University"
+license: MIT
+repository-code: "https://github.com/bhavjeetsinghh/conformal-rul-risk"
+date-released: 2026-11-30

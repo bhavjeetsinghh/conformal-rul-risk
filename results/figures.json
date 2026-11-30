@@ -1,0 +1,63 @@
+{
+ "fig1_coverage_by_rul": {
+  "[0, 10)": {
+   "LB-cqr-global": 0.9980253878702398,
+   "LB-cqr-mondrian": 0.9018335684062059,
+   "LB-split-global": 0.9944992947813822,
+   "LB-split-mondrian": 0.9449929478138223
+  },
+  "[10, 20)": {
+   "LB-cqr-global": 0.9944992947813822,
+   "LB-cqr-mondrian": 0.9275035260930888,
+   "LB-split-global": 0.9942172073342737,
+   "LB-split-mondrian": 0.914950634696756
+  },
+  "[20, 30)": {
+   "LB-cqr-global": 0.9820874471086036,
+   "LB-cqr-mondrian": 0.9393511988716502,
+   "LB-split-global": 0.9929478138222849,
+   "LB-split-mondrian": 0.9485190409026798
+  },
+  "[30, 40)": {
+   "LB-cqr-global": 0.9433004231311707,
+   "LB-cqr-mondrian": 0.9396332863187589,
+   "LB-split-global": 0.971509167842031,
+   "LB-split-mondrian": 0.9145275035260931
+  },
+  "[40, 50)": {
+   "LB-cqr-global": 0.9090267983074753,
+   "LB-cqr-mondrian": 0.9022566995768688,
+   "LB-split-global": 0.9311706629055007,
+   "LB-split-mondrian": 0.9327221438645981
+  },
+  "[50, 75)": {
+   "LB-cqr-global": 0.876716974732915,
+   "LB-cqr-mondrian": 0.9098411621728563,
+   "LB-split-global": 0.8379401955796733,
+   "LB-split-mondrian": 0.8837827143745407
+  },
+  "[75, 100)": {
+   "LB-cqr-global": 0.9087889930020163,
+   "LB-cqr-mondrian": 0.931443482386431,
+   "LB-split-global": 0.8822796821254892,
+   "LB-split-mondrian": 0.934290119795991
+  },
+  "[100, 125)": {
+   "LB-cqr-global": 0.9763735495596253,
+   "LB-cqr-mondrian": 0.9850412414371592,
+   "LB-split-global": 0.9969942681392423,
+   "LB-split-mondrian": 0.9995805955543129
+  },
+  "[125, 400)": {
+   "LB-cqr-global": 1.0,
+   "LB-cqr-mondrian": 1.0,
+   "LB-split-global": 1.0,
+   "LB-split-mondrian": 1.0
+  }
+ },
+ "fig3_engine": {
+  "dataset": "FD004",
+  "unit": 15,
+  "life": 224
+ }
+}
